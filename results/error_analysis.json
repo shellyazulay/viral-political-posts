@@ -1,0 +1,160 @@
+{
+ "rules": {
+  "short": "<= 12 words (bottom 25% of training posts)",
+  "quote": "pair of quote marks around 2+ words",
+  "mixed_language": "a Latin word of 3+ letters or any Arabic letter",
+  "link": "contains a URL",
+  "event_day": "posted on a day with >= 3 viral posts across all politicians",
+  "near_threshold": "comment count within ±10% of the politician's viral threshold"
+ },
+ "counts": {
+  "TN": 2083,
+  "FP": 263,
+  "FN": 93,
+  "TP": 44
+ },
+ "share_pct": {
+  "FP": {
+   "short": 27.8,
+   "quote": 21.7,
+   "mixed_language": 16.3,
+   "link": 3.0,
+   "event_day": 36.9,
+   "near_threshold": 1.1,
+   "no_category": 24.3
+  },
+  "FN": {
+   "short": 31.2,
+   "quote": 23.7,
+   "mixed_language": 11.8,
+   "link": 2.2,
+   "event_day": 50.5,
+   "near_threshold": 22.6,
+   "no_category": 15.1
+  },
+  "TP": {
+   "short": 31.8,
+   "quote": 25.0,
+   "mixed_language": 18.2,
+   "link": 0.0,
+   "event_day": 68.2,
+   "near_threshold": 15.9,
+   "no_category": 9.1
+  },
+  "TN": {
+   "short": 23.9,
+   "quote": 22.6,
+   "mixed_language": 16.9,
+   "link": 4.6,
+   "event_day": 31.1,
+   "near_threshold": 1.5,
+   "no_category": 28.1
+  }
+ },
+ "errors_by_politician": {
+  "Amir Peretz": {
+   "FN": 0,
+   "FP": 7
+  },
+  "Aryeh Deri": {
+   "FN": 0,
+   "FP": 7
+  },
+  "Avi Gabbay": {
+   "FN": 3,
+   "FP": 7
+  },
+  "Avigdor Liberman": {
+   "FN": 4,
+   "FP": 11
+  },
+  "Ayelet Shaked": {
+   "FN": 12,
+   "FP": 20
+  },
+  "Ayman Odeh": {
+   "FN": 5,
+   "FP": 3
+  },
+  "Benjamin Netanyahu": {
+   "FN": 11,
+   "FP": 34
+  },
+  "Benny Gantz": {
+   "FN": 5,
+   "FP": 30
+  },
+  "Bezazel Smotrich": {
+   "FN": 5,
+   "FP": 6
+  },
+  "Ehud Barak": {
+   "FN": 2,
+   "FP": 10
+  },
+  "Gabi Ashkenazi": {
+   "FN": 3,
+   "FP": 2
+  },
+  "Itamar Ben-Gvir": {
+   "FN": 3,
+   "FP": 15
+  },
+  "Itzik Shmuli": {
+   "FN": 3,
+   "FP": 2
+  },
+  "Merav Michaeli": {
+   "FN": 1,
+   "FP": 3
+  },
+  "Miri Regev": {
+   "FN": 6,
+   "FP": 9
+  },
+  "Moshe Bogie Ya'alon": {
+   "FN": 2,
+   "FP": 8
+  },
+  "Moshe Feiglin": {
+   "FN": 4,
+   "FP": 11
+  },
+  "Moshe kahalon": {
+   "FN": 4,
+   "FP": 2
+  },
+  "Naftali Bennett": {
+   "FN": 5,
+   "FP": 15
+  },
+  "Nitzan Horowitz": {
+   "FN": 2,
+   "FP": 9
+  },
+  "Orly Levy-Abkasis": {
+   "FN": 0,
+   "FP": 10
+  },
+  "Rafi Peretz": {
+   "FN": 3,
+   "FP": 3
+  },
+  "Stav Shaffir": {
+   "FN": 2,
+   "FP": 4
+  },
+  "Tamar Zandberg": {
+   "FN": 1,
+   "FP": 9
+  },
+  "Tzipi Livni": {
+   "FN": 2,
+   "FP": 3
+  },
+  "Yair Lapid": {
+   "FN": 5,
+   "FP": 23
+  }
+ }
+}

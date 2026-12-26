@@ -1,0 +1,9 @@
+run_id,date,data,split,system,result
+random_80_20-m1,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",random_80_20,m1 base LR C=0.01 max_features=None clean=True,test F1=0.119 PR-AUC=0.067
+random_80_20-m2,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",random_80_20,m2 text LR C=0.1 max_features=None clean=True,test F1=0.138 PR-AUC=0.137
+random_80_20-m3,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",random_80_20,m3 comb LR C=1.0 max_features=None clean=True,test F1=0.198 PR-AUC=0.133
+time_forward-m1,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",time_forward,m1 base LR C=0.01 max_features=None clean=True,test F1=0.171 PR-AUC=0.108
+time_forward-m2,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",time_forward,m2 text LR C=0.1 max_features=None clean=True,test F1=0.172 PR-AUC=0.139
+time_forward-m3,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",time_forward,m3 comb LR C=1.0 max_features=None clean=True,test F1=0.183 PR-AUC=0.131
+random_80_20_noclean-m2,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",random_80_20_noclean,m2 text LR C=0.1 max_features=None clean=False,test F1=0.162 PR-AUC=0.110
+random_80_20_noclean-m3,2026-12-20,"AllPosts201811_202003 minus 'No Text', N=12415",random_80_20_noclean,m3 comb LR C=1.0 max_features=None clean=False,test F1=0.166 PR-AUC=0.111
