@@ -36,8 +36,20 @@ Run the scripts in this order: `run_experiments.py` must run before the others.
 - **Uncertainty:** 95% confidence intervals from 1,000 bootstrap resamples of politicians.
 - **Reproducibility:** fixed random seed (0), so a rerun gives the same split and the same numbers.
 
+## Important: install the exact library versions
+The numbers in the article are reproduced exactly only with these versions, which are pinned in `requirements.txt`:
+
+| Library | Version |
+|---|---|
+| numpy | 2.5.5 |
+| pandas | 3.1.1 |
+| scikit-learn | 1.9.1 |
+| scipy | 1.18.1 |
+
+With other versions, the random train/test split and the cross-validation folds can come out differently, and then every number in the results changes (the conclusions were the same in a test with older versions, but the numbers were not). Always install with `pip install -r requirements.txt`. The code was tested with Python 3.12 and 3.14. The full list of packages in the environment used for the article is in `results/requirements.lock`.
+
 ## How to run on a computer
-Python 3 is required.
+Python 3.12 or later is required.
 ```
 pip install -r requirements.txt
 python scripts/audit_data.py
@@ -48,7 +60,7 @@ python scripts/word_significance.py
 python scripts/bootstrap_wins.py
 python scripts/noclean_diff.py
 ```
-`run_experiments.py` takes about 10–15 minutes on a laptop. The exact library versions used for the article are in `results/requirements.lock`; with other versions, the last decimal digits may differ slightly.
+`run_experiments.py` takes about 10–15 minutes on a laptop.
 
 ## How to run in Google Colab
 1. Open https://colab.research.google.com → *New notebook*.
@@ -70,7 +82,7 @@ python scripts/noclean_diff.py
 - `check_code.ipynb` – a Google Colab notebook that downloads the data, runs all the scripts, and checks that every number matches the article.
 - `scripts/` – all the code.
 - `results/` – the outputs used in the article; the experiment log (`experiment_log.csv`, every run, including those that did not improve the results); the frozen test-set post IDs (`frozen_test_ids.csv`); the exact library versions (`requirements.lock`).
-- `requirements.txt` – the libraries needed to run the code.
+- `requirements.txt` – the exact library versions needed to reproduce the article's numbers.
 
 ## Main results (test set: 2,483 posts, 5.5% viral)
 | Model | F1 | PR-AUC |

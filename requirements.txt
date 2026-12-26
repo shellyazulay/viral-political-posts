@@ -1,4 +1,7 @@
-numpy>=2.0
-pandas>=2.2
-scikit-learn>=1.5
-scipy>=1.11
+# Install exactly these versions (pip install -r requirements.txt).
+# Other versions of scikit-learn/pandas/numpy can produce a different random train/test split,
+# and then every number in the results changes. Tested with Python 3.12 and 3.14.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
